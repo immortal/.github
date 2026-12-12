@@ -7,12 +7,6 @@
 <p align="center"><strong>Keep your processes running.</strong></p>
 
 <p align="center">
-  <a href="https://immortal.run/">Website &amp; docs</a> ·
-  <a href="https://github.com/immortal/immortal">Source code</a> ·
-  <a href="https://github.com/immortal/immortal/releases">Releases</a>
-</p>
-
-<p align="center">
   <strong><a href="https://github.com/sponsors/immortal">🩷 Sponsor Immortal</a></strong>
 </p>
 
