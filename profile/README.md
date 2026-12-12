@@ -10,7 +10,7 @@
   <strong><a href="https://github.com/sponsors/immortal">🩷 Sponsor Immortal</a></strong>
 </p>
 
-Immortal is an open-source, cross-platform process supervisor for Unix systems. It runs applications as services, monitors their processes, and can restart them automatically when they exit.
+Immortal is an open-source, cross-platform process supervisor for \*nix systems. It runs applications as services, monitors their processes, and can restart them automatically when they exit.
 
 - Coordinate service startup with dependencies.
 - Capture service output in logs.
